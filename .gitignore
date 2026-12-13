@@ -1,0 +1,29 @@
+# Dependensi & build
+node_modules/
+client/dist/
+server/dist/
+
+# File lingkungan
+.env
+.env.local
+server/.env
+client/.env
+
+# Log & hasil test
+logs/
+*.log
+coverage/
+playwright-report/
+test-results/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Dokumen sensitif, KYC, backup & kunci privat
+server/uploads/kyc/
+database/backups/
+*.pem
+*.key
+*.p12

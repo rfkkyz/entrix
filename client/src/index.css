@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0b0b0f] text-zinc-100 antialiased;
+  }
+}
+
+/* Pastikan seluruh halaman publik konsisten memakai tema gelap Netflix tanpa teks menabrak */
+.netflix-theme .bg-white,
+.netflix-theme .bg-slate-50,
+.netflix-theme .bg-slate-100 {
+  background-color: rgba(20, 20, 26, 0.9) !important;
+  color: #f4f4f5 !important;
+}
+
+.netflix-theme .text-slate-900,
+.netflix-theme .text-slate-800,
+.netflix-theme .text-slate-700 {
+  color: #f4f4f5 !important;
+}
+
+.netflix-theme .text-slate-600,
+.netflix-theme .text-slate-500,
+.netflix-theme .text-slate-400 {
+  color: #a1a1aa !important;
+}
+
+.netflix-theme .border-slate-200,
+.netflix-theme .border-slate-300,
+.netflix-theme .border-slate-100 {
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+.netflix-theme .text-indigo-700,
+.netflix-theme .text-indigo-600 {
+  color: #f87171 !important;
+}
+
+.netflix-theme input,
+.netflix-theme select,
+.netflix-theme textarea {
+  background-color: #18181f !important;
+  color: #f4f4f5 !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}

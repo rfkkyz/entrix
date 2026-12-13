@@ -1,0 +1,18 @@
+{
+  "name": "entrix-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Platform penjualan tiket event multi-tenant (ENTRIX)",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "db:migrate": "npm --prefix server run db:migrate",
+    "db:seed": "npm --prefix server run db:seed",
+    "db:reset": "npm --prefix server run db:reset",
+    "test": "npm --prefix server test",
+    "test:e2e": "npx playwright test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
